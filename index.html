@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Délice Royale  — Pâtisserie Artisanale</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Serif+Display:ital@0;1&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Grain texture overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- SVG Decorative defs -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <filter id="paper">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+        <feBlend in="SourceGraphic" mode="multiply"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ══ HEADER ══ -->
+  <header class="header">
+    <div class="header-deco-left">
+      <span class="deco-line"></span>
+      <span class="deco-wheat">❦</span>
+      <span class="deco-line"></span>
+    </div>
+    <div class="header-center">
+      <p class="header-est">Établie depuis 2020</p>
+      <h1 class="header-logo">Délice Royale</h1>
+      <p class="header-sub">Pâtisserie &amp; Confiserie Artisanale</p>
+    </div>
+    <div class="header-deco-right">
+      <span class="deco-line"></span>
+      <span class="deco-wheat">❦</span>
+      <span class="deco-line"></span>
+    </div>
+    <nav class="nav">
+      <a href="#carte">Notre Carte</a>
+      <span class="nav-sep">·</span>
+      <a href="#savoir-faire">Savoir-faire</a>
+      <span class="nav-sep">·</span>
+      <a href="#commande">Commander</a>
+    </nav>
+    <button class="panier-btn" id="cartBtn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      Panier <span class="panier-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-tape hero-tape--left">fait à la main</div>
+    <div class="hero-tape hero-tape--right">chaque matin</div>
+    <div class="hero-inner">
+      <div class="hero-stamp">
+        <svg viewBox="0 0 120 120" class="stamp-svg">
+          <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text x="60" y="32" text-anchor="middle" font-size="7" font-family="Lora,serif" letter-spacing="3">ARTISAN</text>
+          <text x="60" y="98" text-anchor="middle" font-size="7" font-family="Lora,serif" letter-spacing="2">DEPUIS 2020</text>
+          <text x="60" y="68" text-anchor="middle" font-size="26" font-family="serif">🥐</text>
+        </svg>
+      </div>
+      <div class="hero-text">
+        <p class="hero-kicker">— Bienvenue à la —</p>
+        <h2 class="hero-title">moetaz<br/><em>vraie</em> pâtisserie</h2>
+        <div class="hero-divider">
+          <span></span><span class="hero-divider-icon">✦</span><span></span>
+        </div>
+        <p class="hero-desc">Chaque création naît d'un savoir-faire transmis de génération en génération. Beurre frais, fruits de saison, et le temps qu'il faut.</p>
+        <div class="hero-btns">
+          <a href="#carte" class="btn-retro btn-primary">Voir la carte du jour</a>
+          <a href="#commande" class="btn-retro btn-outline">Passer commande</a>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="sketch-frame">
+          <div class="sketch-inner">
+            <div class="big-emoji">🎂</div>
+            <div class="sketch-sparkle s1">✦</div>
+            <div class="sketch-sparkle s2">·</div>
+            <div class="sketch-sparkle s3">✦</div>
+          </div>
+          <div class="sketch-caption">Gâteau du Moment</div>
+        </div>
+        <div class="float-badge fb1">🍓<br/><small>Frais</small></div>
+        <div class="float-badge fb2">🧈<br/><small>AOC</small></div>
+        <div class="float-badge fb3">🌾<br/><small>Local</small></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">↓ Découvrir nos créations</div>
+  </section>
+
+  <!-- ══ RIBBON ══ -->
+  <div class="ribbon">
+    <div class="ribbon-track">
+      <span>🥐 Croissants</span><span class="rsep">✦</span>
+      <span>🎂 Entremets</span><span class="rsep">✦</span>
+      <span>🍫 Chocolats</span><span class="rsep">✦</span>
+      <span>🧁 Cupcakes</span><span class="rsep">✦</span>
+      <span>🫧 Macarons</span><span class="rsep">✦</span>
+      <span>🍓 Tartes</span><span class="rsep">✦</span>
+      <span>🥮 Choux</span><span class="rsep">✦</span>
+      <span>🥐 Croissants</span><span class="rsep">✦</span>
+      <span>🎂 Entremets</span><span class="rsep">✦</span>
+      <span>🍫 Chocolats</span><span class="rsep">✦</span>
+      <span>🧁 Cupcakes</span><span class="rsep">✦</span>
+      <span>🫧 Macarons</span><span class="rsep">✦</span>
+      <span>🍓 Tartes</span><span class="rsep">✦</span>
+      <span>🥮 Choux</span><span class="rsep">✦</span>
+    </div>
+  </div>
+
+  <!-- ══ SAVOIR-FAIRE ══ -->
+  <section id="savoir-faire" class="savoir">
+    <div class="savoir-inner">
+      <div class="section-label">Notre philosophie</div>
+      <h2 class="section-title">Fait avec <em>soin</em>, mangé avec <em>bonheur</em></h2>
+      <div class="savoir-grid">
+        
+        <div class="savoir-card">
+          <div class="savoir-icon">⏰</div>
+          <h3>Temps respecté</h3>
+          <p>Nos croissants fermentent 18 heures. Nos brioches reposent une nuit. On ne triche pas sur le temps.</p>
+        </div>
+        <div class="savoir-card">
+          <div class="savoir-icon">👐</div>
+          <h3>Main de maître</h3>
+          <p>Feuilletages laminés à la main, glaçages miroir versés à la louche. Aucune machine ne replace l'œil.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PRODUCTS ══ -->
+  <section id="carte" class="carte">
+    <div class="carte-header">
+      <div class="section-label">La carte du jour</div>
+      <h2 class="section-title">Nos créations <em>artisanales</em></h2>
+      <div class="cat-tabs" id="catTabs">
+        <button class="tab active" data-cat="all">Tout</button>
+        <button class="tab" data-cat="gateau">Gâteaux</button>
+        <button class="tab" data-cat="viennois">Viennoiseries</button>
+        <button class="tab" data-cat="chocolat">Chocolats</button>
+        <button class="tab" data-cat="macaron">Macarons</button>
+        <button class="tab" data-cat="cupcake">Cupcakes</button>
+      </div>
+    </div>
+    <div class="produits-grid" id="produitsGrid"></div>
+  </section>
+
+  <!-- ══ COMMANDE ══ -->
+  <section id="commande" class="commande">
+    <div class="commande-inner">
+      <div class="commande-left">
+        <div class="section-label">Votre sélection</div>
+        <h2 class="section-title">Mon <em>panier</em></h2>
+        <div class="panier-liste" id="panierListe">
+          <p class="panier-vide">Votre panier est vide.<br/><small>Parcourez notre carte et ajoutez vos douceurs.</small></p>
+        </div>
+        <div class="panier-total" id="panierTotal" style="display:none">
+          <span>Total de votre commande</span>
+          <strong id="totalAmount">0 DT</strong>
+        </div>
+      </div>
+      <div class="commande-right">
+        <div class="form-header">
+          <span class="form-ornement">✦</span>
+          <h3>Vos coordonnées</h3>
+          <span class="form-ornement">✦</span>
+        </div>
+        <div class="champ">
+          <label>Nom complet</label>
+          <input type="text" id="clientName" placeholder="Votre nom et prénom"/>
+        </div>
+        <div class="champ">
+          <label>Téléphone</label>
+          <input type="tel" id="clientPhone" placeholder="+216 XX XXX XXX"/>
+        </div>
+        <div class="champ">
+          <label>Adresse de livraison</label>
+          <input type="text" id="clientAddress" placeholder="Rue, ville, code postal"/>
+        </div>
+        <div class="champ">
+          <label>Date souhaitée</label>
+          <input type="date" id="clientDate"/>
+        </div>
+        <div class="champ">
+          <label>Remarques &amp; personnalisation</label>
+          <textarea id="clientNote" placeholder="Message sur le gâteau, allergies, préférences…"></textarea>
+        </div>
+        <button class="btn-whatsapp" onclick="envoyerCommande()">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.107.549 4.088 1.515 5.812L0 24l6.335-1.496A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-4.964-1.347l-.356-.211-3.758.887.938-3.651-.232-.374A9.78 9.78 0 012.182 12C2.182 6.573 6.573 2.182 12 2.182c5.427 0 9.818 4.391 9.818 9.818 0 5.428-4.391 9.818-9.818 9.818z"/></svg>
+          Envoyer via WhatsApp
+        </button>
+        <p class="wa-note">Confirmation par notre équipe sous 1 heure en horaires d'ouverture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="footer-ornement">✦ ✦ ✦</div>
+    <div class="footer-logo">Délice Royale</div>
+    <p>Pâtisserie artisanale — Ouverte du mardi au dimanche, 7h–19h</p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/delice_royale_patisserie?igsh=ZzI0ZWlzajJ0dHFj">Instagram</a>
+      <span>·</span>
+      <a href="#">Facebook</a>
+      <span>·</span>
+      <a href="#">WhatsApp</a>
+    </div>
+    <p class="footer-copy">© 2025 Délice Royale. Fait avec ❤️ et beaucoup de beurre.</p>
+  </footer>
+
+  <!-- ══ MODAL ══ -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal" id="modal">
+      <button class="modal-fermer" id="modalFermer">✕</button>
+      <div class="modal-emoji" id="mEmoji"></div>
+      <div class="modal-cat" id="mCat"></div>
+      <h2 class="modal-nom" id="mNom"></h2>
+      <p class="modal-desc" id="mDesc"></p>
+      <div class="modal-tags" id="mTags"></div>
+      <div class="modal-prix" id="mPrix"></div>
+      <div class="modal-qty">
+        <button class="qty-btn" id="qtyMinus">−</button>
+        <span id="qtyNum">1</span>
+        <button class="qty-btn" id="qtyPlus">+</button>
+      </div>
+      <button class="btn-retro btn-primary modal-ajouter" id="modalAjouterBtn">Ajouter au panier</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
